@@ -1,0 +1,3 @@
+## About the CPU
+
+This CPU has been through many different iterations, with a total of 10 different versions (9 BETA releases, and 1 STABLE release). The original name for the CPU was the Zedion S1, but that only stuck for versions 0.8 and 0.9. Before those versions, there wasn't a name. Now, the name is just the MISC-I CPU. To be ready for a stable release, transforming 0.9 into 1.0 wasn't a hassle. I just added the ability to delete an instruction, and did some graphical touch-ups. The CPU has a top speed of 30 Hz, but that is held back. With some editing to the source code, it can be throttled to much higher speeds. The backstory of this CPU isn't very interesting, but it is neat.
