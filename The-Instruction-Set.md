@@ -2,9 +2,9 @@
 
 The instruction set for this CPU is called MISC-I, which stands for Minimal Instruction Set Computing. The I stands for iteration 1. Here are the instructions and what they so:
 
-* say <text string> - Prints text to the screen.
-* jmp <line number> - Jumps to a certain line in the instructions file.
-* set <register> <number value> - Sets a register to a certain value.
+* say (text string) - Prints text to the screen.
+* jmp (line number) - Jumps to a certain line in the instructions file.
+* set (register) (number value) - Sets a register to a certain value.
 * prt <register> - Prints the value of a register to the screen.
 * add <register> <register> <output register> - Adds two registers and puts the sum in another register.
 * min <register> <register> <output register> - Subtracts two registers and puts the difference in another register.
