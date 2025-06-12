@@ -1,4 +1,4 @@
-## Welcome to the MISC--CPU wiki! 
+## Welcome to the MISC-I CPU wiki! 
 There is lots to know about the CPU!
 
 * [About The CPU](https://github.com/AstroMeYT/MISC--CPU/wiki/About-The-CPU#about-the-cpu)
