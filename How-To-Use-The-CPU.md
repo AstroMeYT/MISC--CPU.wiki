@@ -1,0 +1,3 @@
+## How To Use The CPU
+
+The CPU's interface is very simple to work with. To add an instruction, press the space bar, and enter your instruction text. Then press enter to save it. To edit an already-created line, press e, and enter the line number. Press enter, and then enter the new text. Press enter again, and the line has been edited. To delete a line, press d, and then enter the line number to delete. Press enter, and the line is deleted. To run the project, press R to run it. To change the speed, use the slider at the bottom to set the speed value somewhere between 1 Hz and 30 Hz.
