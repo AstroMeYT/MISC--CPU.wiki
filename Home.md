@@ -2,5 +2,5 @@
 There is lots to know about the CPU!
 
 * [About The CPU](https://github.com/AstroMeYT/MISC--CPU/wiki/About-The-CPU#about-the-cpu)
-* MISC-I Instruction Set
+* [MISC-I Instruction Set](https://github.com/AstroMeYT/MISC--CPU/wiki/The-Instruction-Set#the-instruction-set)
 * How To Use The CPU
